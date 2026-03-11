@@ -1,0 +1,22 @@
+# Java
+*.class
+*.jar
+*.war
+target/
+out/
+
+# IDEs
+.idea/
+*.iml
+*.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+*.env
